@@ -1,0 +1,6 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  1.9 108400 17900 ?        Ss   13:49   0:01 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+root           2  0.0  0.0      0     0 ?        S    13:49   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    13:49   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   13:49   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   13:49   0:00 [kworker/R-sync_wq]
