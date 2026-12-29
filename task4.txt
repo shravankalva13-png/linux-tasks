@@ -1,0 +1,1 @@
+uid=1001(devopsuser) gid=1001(devopsuser) groups=1001(devopsuser),1002(devteam)
