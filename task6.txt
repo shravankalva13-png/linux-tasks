@@ -1,0 +1,16 @@
+● nginx.service - The nginx HTTP and reverse proxy server
+     Loaded: loaded (/usr/lib/systemd/system/nginx.service; enabled; preset: disabled)
+     Active: active (running) since Tue 2026-12-29 14:34:51 UTC; 4min 12s ago
+   Main PID: 4292 (nginx)
+      Tasks: 3 (limit: 1060)
+     Memory: 3.7M
+        CPU: 58ms
+     CGroup: /system.slice/nginx.service
+             ├─4292 "nginx: master process /usr/sbin/nginx"
+             ├─4293 "nginx: worker process"
+             └─4294 "nginx: worker process"
+
+Dec 29 14:34:51 ip-172-31-15-131.ap-south-1.compute.internal systemd[1]: Starting nginx.service - The nginx HTTP and reverse proxy server...
+Dec 29 14:34:51 ip-172-31-15-131.ap-south-1.compute.internal nginx[4290]: nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+Dec 29 14:34:51 ip-172-31-15-131.ap-south-1.compute.internal nginx[4290]: nginx: configuration file /etc/nginx/nginx.conf test is successful
+Dec 29 14:34:51 ip-172-31-15-131.ap-south-1.compute.internal systemd[1]: Started nginx.service - The nginx HTTP and reverse proxy server.
