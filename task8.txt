@@ -1,0 +1,15 @@
+Filesystem        Size  Used Avail Use% Mounted on
+devtmpfs          4.0M     0  4.0M   0% /dev
+tmpfs             457M     0  457M   0% /dev/shm
+tmpfs             183M  444K  183M   1% /run
+efivarfs          128K  2.7K  121K   3% /sys/firmware/efi/efivars
+/dev/nvme0n1p1    8.0G  1.7G  6.3G  21% /
+tmpfs             457M     0  457M   0% /tmp
+/dev/nvme0n1p128   10M  1.3M  8.7M  13% /boot/efi
+tmpfs              92M     0   92M   0% /run/user/1000
+0	proedge
+4.0K	task4.txt
+4.0K	task5.txt
+4.0K	task6.txt
+4.0K	task7.txt
+4.0K	task8.txt
